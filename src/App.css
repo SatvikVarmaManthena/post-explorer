@@ -1,0 +1,52 @@
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+.post-grid {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.post-card {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.selected {
+  background: #eeeeee;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.details {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.comment {
+  padding: 10px;
+  margin: 10px 0;
+  background: #eeeeee;
+}
+
+.error {
+  color: red;
+}
+
+small {
+  color: gray;
+}
